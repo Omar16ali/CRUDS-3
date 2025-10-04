@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: #1e1e1e;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.head {
+  background-color: #f44336;
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.head h2 {
+  margin: 0;
+  font-weight: bold;
+}
+
+.inputs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.inputs input,
+.inputs textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2e2e2e;
+  color: white;
+  flex: 1 1 30%;
+}
+
+.inputs textarea {
+  height: 120px;
+  flex: 1 1 100%;
+  resize: none;
+}
+
+#submit {
+  background-color: transparent;
+  color: #004d40;
+  border: 1px solid #004d40;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+#submit:hover {
+  background-color: #004d40;
+  color: #84ccc0;
+}
+
+.form-control::placeholder{
+  color: #d3d0d080;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border-bottom: 1px solid #444;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  color: #ccc;
+}
+
+td {
+  color: #eee;
+}
